@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Muqaddas 💗</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  height:100vh;
+  overflow:hidden;
+  font-family:Georgia,serif;
+  color:white;
+  background:linear-gradient(135deg,#d98bbd,#a879c9,#6956a5);
+}
+
+.screen{
+  display:none;
+  height:100vh;
+  height:100svh;
+  width:100%;
+  padding:22px 15px;
+  align-items:center;
+  justify-content:center;
+  flex-direction:column;
+  overflow:hidden;
+  position:relative;
+  background:linear-gradient(135deg,#d98bbd,#a879c9,#6956a5);
+}
+
+.screen.active{display:flex}
+
+.content{
+  position:relative;
+  z-index:2;
+  width:100%;
+  max-width:650px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:17px;
+  text-align:center;
+}
+
+h1{
+  font-size:clamp(32px,8vw,55px);
+  color:#fff5fc;
+  text-shadow:0 0 20px #ffdbf3;
+}
+
+h2{
+  color:#ffe5f5;
+  font-size:clamp(22px,5vw,31px);
+}
+
+p{
+  font-size:clamp(15px,3.5vw,19px);
+  line-height:1.6;
+}
+
+.big{font-size:55px}
+
+.card{
+  width:95%;
+  max-width:540px;
+  padding:22px;
+  border:1px solid #ffffff80;
+  border-radius:24px;
+  background:#ffffff20;
+  box-shadow:0 0 25px #552b7740;
+  backdrop-filter:blur(8px);
+}
+
+button{
+  padding:12px 24px;
+  border:1px solid #fff0fa;
+  border-radius:30px;
+  background:#ffffff25;
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:hover{
+  background:#ffe0f1;
+  color:#774b91;
+  transform:scale(1.05);
+}
+
+.nav{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+}
+
+.floating{
+  position:fixed;
+  bottom:-40px;
+  pointer-events:none;
+  z-index:1;
+  animation:fly linear forwards;
+}
+
+@keyframes fly{
+  0%{transform:translateY(0) rotate(0);opacity:0}
+  15%{opacity:.85}
+  100%{transform:translateY(-115vh) rotate(35deg);opacity:0}
+}
+
+.glow{
+  color:#fff4c9;
+  text-shadow:0 0 15px #ffe8a8;
+}
+
+@media(max-height:650px){
+  .content{gap:10px}
+  .card{padding:13px}
+  .big{font-size:38px}
+  p{font-size:14px}
+  button{padding:9px 18px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- SCREEN 1: WELCOME -->
+<section class="screen active">
+<div class="content">
+  <div class="big">💗 🎀 💗</div>
+  <p>A Little Surprise Made With Love</p>
+  <h1>MUQADDAS</h1>
+  <h2>My Dear Maddo ✨</h2>
+  <p>Welcome to your own little world of happiness!</p>
+  <button onclick="go(1)">Open Your Surprise 💌</button>
+</div>
+</section>
+
+<!-- SCREEN 2: SPECIAL WELCOME -->
+<section class="screen">
+<div class="content">
+  <div class="big">👑</div>
+  <h1>Hello, Madam Ji!</h1>
+  <div class="card">
+    <h2>Dear Maddo 🌸</h2>
+    <p>Every special person deserves a special surprise.</p>
+    <p>And today, this little world belongs to you, My Queen!</p>
+  </div>
+  <div class="nav">
+    <button onclick="go(0)">Back</button>
+    <button onclick="go(2)">Next 💕</button>
+  </div>
+</div>
+</section>
+
+<!-- SCREEN 3: SPECIAL MESSAGE -->
+<section class="screen">
+<div class="content">
+  <div class="big">💌</div>
+  <h1>A Message For You</h1>
+  <div class="card">
+    <h2>My Special Janab 💗</h2>
+    <p>You are one of those people who make ordinary moments feel special.</p>
+    <p>May your smile always shine and your days always be filled with happiness.</p>
+    <p class="glow">Keep Shining, My Queen! ✨</p>
+  </div>
+  <div class="nav">
+    <button onclick="go(1)">Back</button>
+    <button onclick="go(3)">Next 🌷</button>
+  </div>
+</div>
+</section>
+
+<!-- SCREEN 4: CUTE NICKNAMES -->
+<section class="screen">
+<div class="content">
+  <div class="big">🎀</div>
+  <h1>Just For You</h1>
+  <div class="card">
+    <h2>Dear Maddo 💕</h2>
+    <p>Because you are my favourite Madam Ji!</p>
+    <h2>My Queen 👑</h2>
+    <p>Because you deserve royal happiness.</p>
+    <h2>Sweetheart Maddo 🌸</h2>
+    <p>Because this little world is made especially for you.</p>
+    <h2>Janab Ji ✨</h2>
+    <p>Always stay amazing!</p>
+  </div>
+  <div class="nav">
+    <button onclick="go(2)">Back</button>
+    <button onclick="go(4)">Next 💗</button>
+  </div>
+</div>
+</section>
+
+<!-- SCREEN 5: MEMORIES -->
+<section class="screen">
+<div class="content">
+  <div class="big">🦋</div>
+  <h1>Beautiful Memories</h1>
+  <div class="card">
+    <h2>Little Moments, Big Memories</h2>
+    <p>Some moments become memories.</p>
+    <p>Some memories become treasures.</p>
+    <p>And some people make those memories beautiful. 💗</p>
+    <p>📸 Add your favourite pictures here!</p>
+  </div>
+  <div class="nav">
+    <button onclick="go(3)">Back</button>
+    <button onclick="go(5)">Next 🌸</button>
+  </div>
+</div>
+</section>
+
+<!-- SCREEN 6: SPECIAL DUA -->
+<section class="screen">
+<div class="content">
+  <div class="big">🤲 🌙</div>
+  <h1 class="glow">A Beautiful Dua</h1>
+  <div class="card">
+    <h2>May Allah Bless You 💗</h2>
+    <p>May Allah fill your life with endless happiness, grant you success, protect you from every difficulty, and make all your beautiful dreams come true.</p>
+    <p>May your heart always find peace and your days shine with blessings.</p>
+    <h2 class="glow">Ameen! 🤍</h2>
+  </div>
+  <div class="nav">
+    <button onclick="go(4)">Back</button>
+    <button onclick="go(6)">Next ✨</button>
+  </div>
+</div>
+</section>
+
+<!-- SCREEN 7: WISHES -->
+<section class="screen">
+<div class="content">
+  <div class="big">🌷✨</div>
+  <h1>My Wishes For You</h1>
+  <div class="card">
+    <h2>Dear Maddo,</h2>
+    <p>May you always have reasons to smile.</p>
+    <p>May every new day bring you something beautiful.</p>
+    <p>May your dreams turn into reality.</p>
+    <p>And may happiness always find its way to you. 💕</p>
+  </div>
+  <div class="nav">
+    <button onclick="go(5)">Back</button>
+    <button onclick="go(7)">Final Surprise 💖</button>
+  </div>
+</div>
+</section>
+
+<!-- SCREEN 8: FINAL -->
+<section class="screen">
+<div class="content">
+  <div class="big">💖👑💖</div>
+  <h1>For My Queen</h1>
+  <div class="card">
+    <h2>MUQADDAS</h2>
+    <p>This little website was made to bring a smile to your face.</p>
+    <p>Never forget how special you are!</p>
+    <h2 class="glow">Stay Happy, Dear Maddo! 🦋</h2>
+    <p>With lots of good wishes and love. 🎀</p>
+  </div>
+  <button onclick="go(0)">Back To Beginning 🏡</button>
+</div>
+</section>
+
+<script>
+let current=0;
+const screens=document.querySelectorAll('.screen');
+
+function go(n){
+  screens[current].classList.remove('active');
+  current=n;
+  screens[current].classList.add('active');
+  window.scrollTo(0,0);
+}
+
+// A few slowly floating decorations
+function createDecoration(){
+  const items=['💗','💕','🦋','🌸','✨','⭐'];
+  const item=document.createElement('div');
+  item.className='floating';
+  item.textContent=items[Math.floor(Math.random()*items.length)];
+  item.style.left=Math.random()*95+'vw';
+  item.style.fontSize=(17+Math.random()*15)+'px';
+  item.style.animationDuration=(9+Math.random()*5)+'s';
+  document.body.appendChild(item);
+  setTimeout(()=>item.remove(),15000);
+}
+
+// Less frequent flying decorations
+setInterval(createDecoration,1400);
+</script>
+
+</body>
+</html>
